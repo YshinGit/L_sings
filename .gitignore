@@ -1,0 +1,19 @@
+# Node / Frontend
+frontend/node_modules/
+frontend/npm-debug.log*
+frontend/dist/
+frontend/build/
+
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# DB / modelos / zips
+backend/*.db
+backend/*.pkl
+backend/*.zip
+
+# Misc
+.DS_Store
+.env

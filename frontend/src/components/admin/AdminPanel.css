@@ -1,0 +1,106 @@
+/* AdminPanel.css */
+.admin-panel {
+  padding: 1.5rem;
+  color: #e2e8f0;
+  background: #121726;
+  min-height: 100vh;
+}
+
+/* Encabezados */
+.admin-panel h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #00ff88;
+}
+
+.admin-panel h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #00ccff;
+}
+
+/* Contenedores */
+.admin-section {
+  border: 1px solid #2d3748;
+  background: #1a1f36;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Botones */
+.admin-btn {
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-right: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.admin-btn.primary {
+  background: #00ccff;
+  color: #fff;
+}
+
+.admin-btn.primary:hover {
+  background: #00a3cc;
+}
+
+.admin-btn.success {
+  background: #00ff88;
+  color: #1a1f36;
+}
+
+.admin-btn.success:hover {
+  background: #00cc6a;
+}
+
+.admin-btn.secondary {
+  background: #4a5568;
+  color: #e2e8f0;
+}
+
+.admin-btn.secondary:hover {
+  background: #2d3748;
+}
+
+/* Inputs */
+.admin-panel input[type="file"] {
+  background: #1a1f36;
+  color: #cbd5e0;
+  border: 1px solid #2d3748;
+  padding: 0.4rem;
+  border-radius: 4px;
+  margin-top: 0.3rem;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Tabla de usuarios */
+.admin-panel table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.8rem;
+}
+
+.admin-panel thead {
+  background: #2d3748;
+  color: #00ff88;
+}
+
+.admin-panel th,
+.admin-panel td {
+  padding: 0.6rem;
+  border-bottom: 1px solid #2d3748;
+  text-align: left;
+}
+
+.admin-panel tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}

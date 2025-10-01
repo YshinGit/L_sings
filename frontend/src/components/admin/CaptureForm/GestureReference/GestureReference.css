@@ -1,0 +1,79 @@
+/* src/components/admin/CaptureForm/GestureReference/GestureReference.css */
+.gesture-reference {
+  background: #161b22; /* fondo oscuro estilo GitHub Dark */
+  border: 1px solid #2d3748;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  color: #e0e0e0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gesture-reference:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
+}
+
+/* Imagen del gesto */
+.gesture-image {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  margin: 0 auto 1rem;
+  background: #0d1117;
+  border-radius: 10px;
+  border: 1px solid #2d3748;
+  padding: 0.5rem;
+}
+
+/* Placeholder si no hay gesto */
+.gesture-placeholder {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 1rem;
+  border-radius: 10px;
+  background: #0d1117;
+  border: 1px dashed #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a0aec0;
+  font-size: 0.9rem;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+/* Etiqueta del gesto */
+.gesture-label {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #00ff88;
+  margin-bottom: 0.5rem;
+}
+
+/* Instrucciones */
+.gesture-instruction {
+  font-size: 0.95rem;
+  color: #a0aec0;
+  line-height: 1.4;
+  padding: 0 0.5rem;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 600px) {
+  .gesture-reference {
+    padding: 1rem;
+  }
+  .gesture-image,
+  .gesture-placeholder {
+    width: 100px;
+    height: 100px;
+  }
+  .gesture-label {
+    font-size: 1rem;
+  }
+  .gesture-instruction {
+    font-size: 0.85rem;
+  }
+}

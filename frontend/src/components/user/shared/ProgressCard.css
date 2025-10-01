@@ -1,0 +1,94 @@
+/* src/components/user/shared/ProgressCard.css */
+.progress-card {
+  background: #1a202c;
+  border: 1px solid #2d3748;
+  border-radius: 12px; /* un poco más redondeado para uniformidad */
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer; /* interacción más intuitiva */
+}
+
+.progress-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 3px; /* más notorio, en línea con ExerciseCard */
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  transition: left 0.3s ease;
+}
+
+.progress-card:hover::before {
+  left: 0;
+}
+
+.progress-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+  border-color: #00ccff;
+}
+
+.progress-card h3 {
+  color: #e2e8f0;
+  font-size: 1.1rem; /* un poco más grande para legibilidad */
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.progress-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #00ff88, #00ccff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #2d3748;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  border-radius: 6px;
+  transition: width 0.5s ease;
+  position: relative;
+}
+
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.progress-percentage {
+  color: #a0aec0;
+  font-weight: 600;
+  font-size: 0.95rem; /* apenas más grande */
+}

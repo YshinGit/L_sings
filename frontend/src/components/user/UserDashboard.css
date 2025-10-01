@@ -1,0 +1,126 @@
+/* src/components/user/UserDashboard.css */
+:root {
+  --color-bg: #0f1419;
+  --color-bg-card: #1a202c;
+  --color-text: #ffffff;
+  --color-subtext: #cbd5e0; /* mejor contraste */
+  --color-accent1: #00ff88;
+  --color-accent2: #00ccff;
+  --color-border: #2d3748;
+  --color-warning: #ffa726;
+}
+
+.user-dashboard {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--color-bg);
+  min-height: calc(100vh - 60px);
+  color: var(--color-text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* HEADER */
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.dashboard-header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, var(--color-accent1), var(--color-accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.dashboard-header p {
+  color: var(--color-subtext);
+  font-size: 1.1rem;
+}
+
+/* SECTIONS */
+.progress-section,
+.practice-section {
+  margin-bottom: 3rem;
+}
+.progress-section h2,
+.practice-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--color-border);
+  padding-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+  transition: color 0.25s ease;
+}
+.progress-section h2:hover,
+.practice-section h2:hover {
+  color: var(--color-accent1);
+  cursor: pointer;
+}
+
+/* CARDS */
+.progress-cards,
+.exercises-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.progress-cards {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.exercises-grid {
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+}
+.progress-cards > div,
+.exercises-grid > div {
+  background: var(--color-bg-card);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  opacity: 0;
+  transform: translateY(15px);
+  animation: fadeInUp 0.6s forwards;
+}
+.progress-cards > div:hover,
+.exercises-grid > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* WARNING */
+.warning-message {
+  background: rgba(255, 165, 38, 0.1);
+  border: 1px solid var(--color-warning);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  text-align: center;
+  color: var(--color-warning);
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(255, 165, 38, 0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .user-dashboard {
+    padding: 1rem;
+  }
+  .dashboard-header h1 {
+    font-size: 2.2rem;
+  }
+  .progress-cards,
+  .exercises-grid {
+    grid-template-columns: 1fr;
+  }
+}
